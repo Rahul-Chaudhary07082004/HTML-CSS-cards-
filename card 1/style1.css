@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  background-color: #2b2b2b;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-card {
+  background-color: #1f1f1f;
+  padding: 20px;
+  width: 500px;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.profile-picture img {
+  height: 180px;
+  width: 180px;
+  border: 4px solid #ffd700;
+  border-radius: 50%;
+  overflow: hidden;
+  object-fit: cover;
+}
+
+.profile-card h1 {
+  font-size: 24px;
+  margin: 10px 0px;
+}
+
+.profile-card h2 {
+  color: #888;
+  font-size: 18px;
+  margin: 5px 0px;
+}
+
+.profile-card p {
+  font-size: 14px;
+  margin: 15px 0px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0px;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.button .message-button {
+  background-color: #fdd700;
+  color: black;
+  padding: 10px 20px;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.5s ease-in-out;
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.button .message-button:hover {
+  background-color: #1c1b10;
+  box-shadow: 0px 8px 10px rgba(255, 255, 0, 0.5);
+  color: white;
+}
